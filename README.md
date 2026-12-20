@@ -11,3 +11,4 @@ Go を学びながら、普段使う小さなツールを作っています。
 
 - [wonderg/kubemask#126](https://github.com/wonderg/kubemask/pull/126) - Check prompt output directory before creating a session file
 - [rohitgollarahalli/mcpx#329](https://github.com/rohitgollarahalli/mcpx/pull/329) - Support `pipeDelimited` and `spaceDelimited` query arrays
+- [wonderg/kubemask#128](https://github.com/wonderg/kubemask/pull/128) - Drop empty ReplicaSets and clarify live limit errors
