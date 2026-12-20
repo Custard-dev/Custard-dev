@@ -10,3 +10,4 @@ Go を学びながら、普段使う小さなツールを作っています。
 ## Contributions
 
 - [wonderg/kubemask#126](https://github.com/wonderg/kubemask/pull/126) - Check prompt output directory before creating a session file.
+- [rohitgollarahalli/mcpx#329](https://github.com/rohitgollarahalli/mcpx/pull/329) - Support `pipeDelimited` and `spaceDelimited` query arrays.
