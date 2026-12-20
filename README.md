@@ -1,14 +1,14 @@
 Learning Go by building small CLI tools.
-Go を学びながら、普段使う小さなツールを作っています。
+Go を学びながら、小さな CLI ツールを作っています。
 
 ## Projects
 
-- [runecount](https://github.com/Custard-dev/runecount) - line, word, UTF-8 rune, and byte counter for files and stdin
-- [epoch](https://github.com/Custard-dev/epoch) - Unix timestamp (`s` / `ms` / `us` / `ns`) and datetime converter
-- [cidr](https://github.com/Custard-dev/cidr) - IPv4/IPv6 CIDR inspector and IP membership checker
+- [runecount](https://github.com/Custard-dev/runecount) - count lines, words, UTF-8 runes and bytes from files or stdin
+- [epoch](https://github.com/Custard-dev/epoch) - convert Unix timestamps and datetimes
+- [cidr](https://github.com/Custard-dev/cidr) - inspect IPv4/IPv6 CIDRs and check IP membership
 
 ## Contributions
 
 - [wonderg/kubemask#126](https://github.com/wonderg/kubemask/pull/126) - Check prompt output directory before creating a session file
 - [rohitgollarahalli/mcpx#329](https://github.com/rohitgollarahalli/mcpx/pull/329) - Support `pipeDelimited` and `spaceDelimited` query arrays
-- [wonderg/kubemask#128](https://github.com/wonderg/kubemask/pull/128) - Drop empty ReplicaSets and clarify live limit errors
+- [wonderg/kubemask#128](https://github.com/wonderg/kubemask/pull/128) - Drop empty ReplicaSets and show counts and a `--workloads` hint on live limit errors
