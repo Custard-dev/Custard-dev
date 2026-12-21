@@ -6,6 +6,7 @@ Go を学びながら、小さな CLI ツールを作っています。
 - [runecount](https://github.com/Custard-dev/runecount) - count lines, words, UTF-8 runes and bytes from files or stdin
 - [epoch](https://github.com/Custard-dev/epoch) - convert Unix timestamps and datetimes
 - [cidr](https://github.com/Custard-dev/cidr) - inspect IPv4/IPv6 CIDRs and check IP membership
+- [probe](https://github.com/Custard-dev/probe) - check HTTP/HTTPS endpoints concurrently
 
 ## Contributions
 
