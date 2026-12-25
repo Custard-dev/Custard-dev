@@ -9,6 +9,7 @@ Go を学びながら、小さなツールを作っています。
 - [cidr](https://github.com/Custard-dev/cidr) - inspect, split, merge and check IPv4/IPv6 CIDRs
 - [probe](https://github.com/Custard-dev/probe) - check HTTP/HTTPS endpoints concurrently
 - [kv](https://github.com/Custard-dev/kv) - in-memory key-value HTTP API server with TTL, persistence and metrics
+- [sift](https://github.com/Custard-dev/sift) - parallel text search CLI
 
 ## Contributions
 
