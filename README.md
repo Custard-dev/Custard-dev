@@ -17,3 +17,4 @@ Go を学びながら、小さなツールを作っています。
 - [wonderg/kubemask#128](https://github.com/wonderg/kubemask/pull/128) - Drop empty ReplicaSets and show counts and a `--workloads` hint on live limit errors
 - [rohitgollarahalli/mcpx#337](https://github.com/rohitgollarahalli/mcpx/pull/337) - Detect and decode hidden text in Unicode variation selectors and filler characters
 - [wonderg/kubemask#132](https://github.com/wonderg/kubemask/pull/132) - Add `--namespace` flag for manifests without `metadata.namespace`
+- [version-fox/vfox#1135](https://github.com/version-fox/vfox/pull/1135) - Name destination instead of probe file in `migrate` validate errors
