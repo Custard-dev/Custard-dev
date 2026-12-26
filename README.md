@@ -1,6 +1,6 @@
 Learning Go by building small tools.
 
-Go を学びながら、小さなツールを作っています。
+Goを学びながら、小さなツールを作っています。
 
 ## Projects
 
