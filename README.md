@@ -21,6 +21,7 @@ Goを学びながら、小さなツールを作っています。
 - [wonderg/kubemask#132](https://github.com/wonderg/kubemask/pull/132) - Add `--namespace` flag for manifests without `metadata.namespace`
 - [version-fox/vfox#1135](https://github.com/version-fox/vfox/pull/1135) - Name destination instead of probe file in `migrate` validate errors
 - [rohitgollarahalli/mcpx#365](https://github.com/rohitgollarahalli/mcpx/pull/365) - Add `--demo` flag for built-in sample report
+- [version-fox/vfox#1137](https://github.com/version-fox/vfox/pull/1137) - Check plugin directory before printing `remove` banner
 
 ## Articles
 
