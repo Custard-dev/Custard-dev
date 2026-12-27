@@ -26,3 +26,4 @@ Goを学びながら、小さなツールを作っています。
 ## Articles
 
 - [Goでキャンセル済みのcontextを渡してもselectをすり抜けた話](https://zenn.dev/custard_dev/articles/31705efe90cd02) (Zenn)
+- [OSSのPRで「Luaが2回ロードされる」とレビューされて直した話](https://zenn.dev/custard_dev/articles/1f5974fb602ef8) (Zenn)
