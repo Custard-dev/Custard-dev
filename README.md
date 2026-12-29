@@ -1,6 +1,6 @@
-Learning Go by building small tools.
+Building CLI tools and backend services in Go, and contributing to open-source projects.
 
-Goを学びながら、小さなツールを作っています。
+Go で CLI ツールやバックエンドのサービスを作りつつ、OSS へのコントリビュートもしています。
 
 ## Projects
 
@@ -29,3 +29,8 @@ Goを学びながら、小さなツールを作っています。
 - [Goでキャンセル済みのcontextを渡してもselectをすり抜けた話](https://zenn.dev/custard_dev/articles/31705efe90cd02) (Zenn)
 - [OSSのPRで「Luaが2回ロードされる」とレビューされて直した話](https://zenn.dev/custard_dev/articles/1f5974fb602ef8) (Zenn)
 - [PostgreSQLのFOR UPDATE SKIP LOCKEDでGoのWebhook配送ワーカーを書いたメモ](https://zenn.dev/custard_dev/articles/a3ff1e2f31a5c9) (Zenn)
+
+## Contact
+
+- X: [@custard_dev](https://x.com/custard_dev) (DMs open / DM 可)
+- Zenn: [custard_dev](https://zenn.dev/custard_dev)
