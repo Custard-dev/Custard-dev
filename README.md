@@ -23,6 +23,7 @@ Go で CLI ツールやバックエンドサービスを作って、OSS にも P
 - [rohitgollarahalli/mcpx#365](https://github.com/rohitgollarahalli/mcpx/pull/365) - Add `--demo` flag for built-in sample report
 - [version-fox/vfox#1137](https://github.com/version-fox/vfox/pull/1137) - Check plugin directory before printing `remove` banner
 - [rohitgollarahalli/mcpx#375](https://github.com/rohitgollarahalli/mcpx/pull/375) - Report tool count and size deltas when scanning with `--baseline`
+- [rohitgollarahalli/mcpx#389](https://github.com/rohitgollarahalli/mcpx/pull/389) - Warn when `cors.allowed_origins` is set while `cors.enabled` is not `true`
 
 ## Articles
 
