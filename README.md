@@ -1,6 +1,6 @@
 Building CLI tools and backend services in Go, and contributing to open-source projects.
 
-Go で CLI ツールやバックエンドのサービスを作りつつ、OSS へのコントリビュートもしています。
+Go で CLI ツールやバックエンドサービスを作って、OSS にも PR を送っています。
 
 ## Projects
 
