@@ -25,6 +25,7 @@ Go で CLI ツールやバックエンドサービスを作って、OSS にも P
 - [rohitgollarahalli/mcpx#375](https://github.com/rohitgollarahalli/mcpx/pull/375) - Report tool count and size deltas when scanning with `--baseline`
 - [rohitgollarahalli/mcpx#389](https://github.com/rohitgollarahalli/mcpx/pull/389) - Warn when `cors.allowed_origins` is set while `cors.enabled` is not `true`
 - [devantler-tech/ksail#9481](https://github.com/devantler-tech/ksail/pull/9481) - Verify KWOK kubeconfig context exists after cluster create
+- [rohitgollarahalli/mcpx#403](https://github.com/rohitgollarahalli/mcpx/pull/403) - Add `--format markdown` and `--markdown-out` to `mcpx scan`
 
 ## Articles
 
