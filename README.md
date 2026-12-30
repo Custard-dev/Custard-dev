@@ -24,12 +24,14 @@ Go で CLI ツールやバックエンドサービスを作って、OSS にも P
 - [version-fox/vfox#1137](https://github.com/version-fox/vfox/pull/1137) - Check plugin directory before printing `remove` banner
 - [rohitgollarahalli/mcpx#375](https://github.com/rohitgollarahalli/mcpx/pull/375) - Report tool count and size deltas when scanning with `--baseline`
 - [rohitgollarahalli/mcpx#389](https://github.com/rohitgollarahalli/mcpx/pull/389) - Warn when `cors.allowed_origins` is set while `cors.enabled` is not `true`
+- [devantler-tech/ksail#9481](https://github.com/devantler-tech/ksail/pull/9481) - Verify KWOK kubeconfig context exists after cluster create
 
 ## Articles
 
 - [Goでキャンセル済みのcontextを渡してもselectをすり抜けた話](https://zenn.dev/custard_dev/articles/31705efe90cd02) (Zenn)
 - [OSSのPRで「Luaが2回ロードされる」とレビューされて直した話](https://zenn.dev/custard_dev/articles/1f5974fb602ef8) (Zenn)
 - [PostgreSQLのFOR UPDATE SKIP LOCKEDでGoのWebhook配送ワーカーを書いたメモ](https://zenn.dev/custard_dev/articles/a3ff1e2f31a5c9) (Zenn)
+- [GoのWebhook配送ワーカーにSSRF対策を入れたメモ](https://zenn.dev/custard_dev/articles/734d29037d598b) (Zenn)
 
 ## Contact
 
