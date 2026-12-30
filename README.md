@@ -36,5 +36,9 @@ Go で CLI ツールやバックエンドサービスを作って、OSS にも P
 
 ## Contact
 
+Open to contract or part-time Go work (backend / CLI).
+
+Go のバックエンドや CLI の開発・改善、DM から相談できます（業務委託・副業）。
+
 - X: [@custard_dev](https://x.com/custard_dev) (DMs open / DM 可)
 - Zenn: [custard_dev](https://zenn.dev/custard_dev)
