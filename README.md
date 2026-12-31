@@ -36,11 +36,6 @@ GoでCLIツールやバックエンドサービスを作って、OSSにもPRを�
 - [GoのWebhook配送ワーカーにSSRF対策を入れたメモ](https://zenn.dev/custard_dev/articles/734d29037d598b) (Zenn)
 - [kindで2 Pod同時に立てたらCREATE TABLE IF NOT EXISTSが23505で落ちた話](https://zenn.dev/custard_dev/articles/0c767680be4091) (Zenn)
 
-## Contact
+## Links
 
-Open to contract or part-time Go work (backend / CLI).
-
-GoのバックエンドやCLIの開発・改善、DMから相談できます（業務委託・副業）。
-
-- X: [@custard_dev](https://x.com/custard_dev) (DMs open / DM 可)
 - Zenn: [custard_dev](https://zenn.dev/custard_dev)
