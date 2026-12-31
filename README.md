@@ -1,6 +1,6 @@
 Writing Go CLIs, small backend services, and occasional OSS PRs.
 
-Go で CLI ツールやバックエンドサービスを作って、OSS にも PR を送っています。
+GoでCLIツールやバックエンドサービスを作って、OSSにもPRを送っています。
 
 ## Projects
 
@@ -40,7 +40,7 @@ Go で CLI ツールやバックエンドサービスを作って、OSS にも P
 
 Open to contract or part-time Go work (backend / CLI).
 
-Go のバックエンドや CLI の開発・改善、DM から相談できます（業務委託・副業）。
+GoのバックエンドやCLIの開発・改善、DMから相談できます（業務委託・副業）。
 
 - X: [@custard_dev](https://x.com/custard_dev) (DMs open / DM 可)
 - Zenn: [custard_dev](https://zenn.dev/custard_dev)
