@@ -14,7 +14,7 @@ GoでCLIツールやバックエンドサービスを作って、OSSにもPRを�
 
 ## Contributions
 
-| Project | Scope |
+| Project | Changes |
 | --- | --- |
 | [rohitgollarahalli/mcpx](https://github.com/rohitgollarahalli/mcpx/pulls?q=is%3Apr+is%3Amerged+author%3ACustard-dev) | Scanning, Markdown report, GitHub Action summary |
 | [wonderg/kubemask](https://github.com/wonderg/kubemask/pulls?q=is%3Apr+is%3Amerged+author%3ACustard-dev) | `--namespace` flag, error hints, output path checks |
