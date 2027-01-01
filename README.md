@@ -4,10 +4,12 @@ GoでCLIツールやバックエンドサービスを作って、OSSにもPRを�
 
 ## Projects
 
-| | Project | Description |
-| :---: | --- | --- |
-| <img src="https://raw.githubusercontent.com/Custard-dev/hookd/main/docs/logo.svg" alt="hookd" width="36" height="36"> | [hookd](https://github.com/Custard-dev/hookd) | Webhook delivery and retry service (PostgreSQL, metrics, k8s, Terraform) |
-| <img src="https://raw.githubusercontent.com/Custard-dev/sift/main/docs/logo.svg" alt="sift" width="36" height="36"> | [sift](https://github.com/Custard-dev/sift) | Parallel text search CLI (stdlib only) |
+<p>
+  <a href="https://github.com/Custard-dev/hookd"><img src="https://raw.githubusercontent.com/Custard-dev/hookd/main/docs/logo.svg" alt="hookd" width="24" height="24" align="absmiddle"> <b>hookd</b></a> - Webhook delivery and retry service (PostgreSQL, metrics, k8s, Terraform)
+</p>
+<p>
+  <a href="https://github.com/Custard-dev/sift"><img src="https://raw.githubusercontent.com/Custard-dev/sift/main/docs/logo.svg" alt="sift" width="24" height="24" align="absmiddle"> <b>sift</b></a> - Parallel text search CLI (stdlib only)
+</p>
 
 [View all repositories →](https://github.com/Custard-dev?tab=repositories&type=source)
 
