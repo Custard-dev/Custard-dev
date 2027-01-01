@@ -14,19 +14,14 @@ GoでCLIツールやバックエンドサービスを作って、OSSにもPRを�
 
 ## Contributions
 
-- [wonderg/kubemask#126](https://github.com/wonderg/kubemask/pull/126) - Check prompt output directory before creating a session file
-- [rohitgollarahalli/mcpx#329](https://github.com/rohitgollarahalli/mcpx/pull/329) - Support `pipeDelimited` and `spaceDelimited` query arrays
-- [wonderg/kubemask#128](https://github.com/wonderg/kubemask/pull/128) - Drop empty ReplicaSets and show counts and a `--workloads` hint on live limit errors
-- [rohitgollarahalli/mcpx#337](https://github.com/rohitgollarahalli/mcpx/pull/337) - Detect and decode hidden text in Unicode variation selectors and filler characters
-- [wonderg/kubemask#132](https://github.com/wonderg/kubemask/pull/132) - Add `--namespace` flag for manifests without `metadata.namespace`
-- [version-fox/vfox#1135](https://github.com/version-fox/vfox/pull/1135) - Name destination instead of probe file in `migrate` validate errors
-- [rohitgollarahalli/mcpx#365](https://github.com/rohitgollarahalli/mcpx/pull/365) - Add `--demo` flag for built-in sample report
-- [version-fox/vfox#1137](https://github.com/version-fox/vfox/pull/1137) - Check plugin directory before printing `remove` banner
-- [rohitgollarahalli/mcpx#375](https://github.com/rohitgollarahalli/mcpx/pull/375) - Report tool count and size deltas when scanning with `--baseline`
-- [rohitgollarahalli/mcpx#389](https://github.com/rohitgollarahalli/mcpx/pull/389) - Warn when `cors.allowed_origins` is set while `cors.enabled` is not `true`
-- [devantler-tech/ksail#9481](https://github.com/devantler-tech/ksail/pull/9481) - Verify KWOK kubeconfig context exists after cluster create
-- [rohitgollarahalli/mcpx#403](https://github.com/rohitgollarahalli/mcpx/pull/403) - Add `--format markdown` and `--markdown-out` to `mcpx scan`
-- [rohitgollarahalli/mcpx#408](https://github.com/rohitgollarahalli/mcpx/pull/408) - Write Markdown scan report to the GitHub Action job summary
+| Project | Scope |
+| --- | --- |
+| [rohitgollarahalli/mcpx](https://github.com/rohitgollarahalli/mcpx/pulls?q=is%3Apr+is%3Amerged+author%3ACustard-dev) | Scanning, Markdown report, GitHub Action summary |
+| [wonderg/kubemask](https://github.com/wonderg/kubemask/pulls?q=is%3Apr+is%3Amerged+author%3ACustard-dev) | `--namespace` flag, error hints, output path checks |
+| [version-fox/vfox](https://github.com/version-fox/vfox/pulls?q=is%3Apr+is%3Amerged+author%3ACustard-dev) | Validation and `remove` error checks |
+| [devantler-tech/ksail](https://github.com/devantler-tech/ksail/pulls?q=is%3Apr+is%3Amerged+author%3ACustard-dev) | KWOK kubeconfig context check |
+
+[View all merged PRs →](https://github.com/pulls/search?q=is%3Apr+is%3Amerged+author%3ACustard-dev+-user%3ACustard-dev)
 
 ## Articles
 
