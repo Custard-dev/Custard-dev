@@ -17,6 +17,7 @@ GoでCLIツールやバックエンドサービスを作って、OSSにもPRを�
 
 | Project | Changes |
 | --- | --- |
+| [open-telemetry/opentelemetry-lambda](https://github.com/open-telemetry/opentelemetry-lambda/pulls?q=is%3Apr+is%3Amerged+author%3ACustard-dev) | `terraform-docs` CI check and README generation |
 | [rohitgollarahalli/mcpx](https://github.com/rohitgollarahalli/mcpx/pulls?q=is%3Apr+is%3Amerged+author%3ACustard-dev) | Scanning, Markdown report, GitHub Action summary |
 | [wonderg/kubemask](https://github.com/wonderg/kubemask/pulls?q=is%3Apr+is%3Amerged+author%3ACustard-dev) | `--namespace` flag, error hints, output path checks |
 | [version-fox/vfox](https://github.com/version-fox/vfox/pulls?q=is%3Apr+is%3Amerged+author%3ACustard-dev) | Validation and `remove` error checks |
