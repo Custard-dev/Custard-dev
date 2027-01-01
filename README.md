@@ -30,7 +30,3 @@ GoでCLIツールやバックエンドサービスを作って、OSSにもPRを�
 - [PostgreSQLのFOR UPDATE SKIP LOCKEDでGoのWebhook配送ワーカーを書いたメモ](https://zenn.dev/custard_dev/articles/a3ff1e2f31a5c9) (Zenn)
 - [GoのWebhook配送ワーカーにSSRF対策を入れたメモ](https://zenn.dev/custard_dev/articles/734d29037d598b) (Zenn)
 - [kindで2 Pod同時に立てたらCREATE TABLE IF NOT EXISTSが23505で落ちた話](https://zenn.dev/custard_dev/articles/0c767680be4091) (Zenn)
-
-## Links
-
-- Zenn: [custard_dev](https://zenn.dev/custard_dev)
