@@ -20,6 +20,7 @@ GoでCLIツールやバックエンドサービスを作って、OSSにもPRを�
 | [wonderg/kubemask](https://github.com/wonderg/kubemask/pulls?q=is%3Apr+is%3Amerged+author%3ACustard-dev) | `--namespace` flag, error hints, output path checks |
 | [version-fox/vfox](https://github.com/version-fox/vfox/pulls?q=is%3Apr+is%3Amerged+author%3ACustard-dev) | Validation and `remove` error checks |
 | [devantler-tech/ksail](https://github.com/devantler-tech/ksail/pulls?q=is%3Apr+is%3Amerged+author%3ACustard-dev) | KWOK kubeconfig context check |
+| [mailvault/mailvault](https://github.com/mailvault/mailvault/pulls?q=is%3Apr+is%3Amerged+author%3ACustard-dev) | Go webhook receiver example |
 
 [View all merged PRs →](https://github.com/pulls/search?q=is%3Apr+is%3Amerged+author%3ACustard-dev+-user%3ACustard-dev)
 
