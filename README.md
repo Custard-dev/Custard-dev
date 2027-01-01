@@ -4,13 +4,12 @@ GoでCLIツールやバックエンドサービスを作って、OSSにもPRを�
 
 ## Projects
 
-- [runecount](https://github.com/Custard-dev/runecount) - count lines, words, UTF-8 runes and bytes from files or stdin
-- [epoch](https://github.com/Custard-dev/epoch) - convert Unix timestamps and datetimes
-- [cidr](https://github.com/Custard-dev/cidr) - inspect, split, merge and check IPv4/IPv6 CIDRs
-- [probe](https://github.com/Custard-dev/probe) - check HTTP/HTTPS endpoints concurrently
-- [kv](https://github.com/Custard-dev/kv) - in-memory key-value HTTP API server with TTL, persistence and metrics
-- [sift](https://github.com/Custard-dev/sift) - parallel text search CLI
-- [hookd](https://github.com/Custard-dev/hookd) - webhook delivery and retry service (PostgreSQL, metrics, k8s, Terraform)
+| | Project | Description |
+| :---: | --- | --- |
+| <img src="https://raw.githubusercontent.com/Custard-dev/hookd/main/docs/logo.svg" alt="hookd" width="36" height="36"> | [hookd](https://github.com/Custard-dev/hookd) | Webhook delivery and retry service (PostgreSQL, metrics, k8s, Terraform) |
+| <img src="https://raw.githubusercontent.com/Custard-dev/sift/main/docs/logo.svg" alt="sift" width="36" height="36"> | [sift](https://github.com/Custard-dev/sift) | Parallel text search CLI (stdlib only) |
+
+[View all repositories →](https://github.com/Custard-dev?tab=repositories&type=source)
 
 ## Contributions
 
