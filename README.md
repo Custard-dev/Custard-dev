@@ -35,3 +35,4 @@ GoでCLIツールやバックエンドサービスを作って、OSSにもPRを�
 - [GoのWebhook配送ワーカーにSSRF対策を入れたメモ](https://zenn.dev/custard_dev/articles/734d29037d598b) (Zenn)
 - [kindで2 Pod同時に立てたらCREATE TABLE IF NOT EXISTSが23505で落ちた話](https://zenn.dev/custard_dev/articles/0c767680be4091) (Zenn)
 - [Goの標準ライブラリだけで.gitignore対応を書いた（sift v0.3.0）](https://zenn.dev/custard_dev/articles/0831cb7e7dfbd7) (Zenn)
+- [GoのWebhook配送サービスにタイムスタンプ付きHMAC署名とjitterを入れたメモ](https://zenn.dev/custard_dev/articles/253e39a4c4e416) (Zenn)
